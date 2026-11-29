@@ -137,3 +137,7 @@ Newest entries at the bottom. One entry per run: date UTC, what merged (PR links
 ## 2026-11-17
 - Main's tvOS CI green (run 818); no open PR of mine, no [I] qa issues. Backlog 4 is complete apart from storm forecast tracks and signing (#58). Docs-only: WIDGETS row 3 still said "first CI run pending"; now marked done.
 - Next: nothing blocking; only pane polish unless the owner asks for more.
+
+## 2026-11-29
+- Main's tvOS CI green (run 818, latest); no open PR of mine, no [I] qa issues. Backlog is complete apart from storm forecast tracks and signing/TestFlight (#58, owner approval needed; #911 reports Apple agreement acceptance pending). No code change this run.
+- Next: nothing blocking; pane polish only unless the owner asks for more.
