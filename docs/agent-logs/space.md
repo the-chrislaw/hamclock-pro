@@ -168,3 +168,7 @@ Newest entries at the bottom. One entry per run: date UTC, what merged (PR links
 - The stale footer read "NOAA SWPC (last reading is old)" and elided at 800x480. Stale notes are now short: "NOAA SWPC · old data" (also "feed late", "no speed", "no Bz", comma-joined). Test asserts the status text stays <= 28 chars.
 - Could not render a stale-state screenshot offline (the sources fixtures directory gave Offline cards here), so the 800x480 result rests on the shorter text only; not validated on device.
 - `qml-settings-setup-1512x982` fails on main too without my change (not mine, left alone). No PRs of mine to merge; #73 and others belong to others.
+
+## 2026-12-06 (UTC): no-op check
+
+- No open PR of mine. #1037 (other area) had ASan still running, #875 failing and #73 conflicting; left alone. Only [B] issue is #531, kept open for the Pi `--offline` re-check. Area B backlog has no unblocked item (bandsmatrix settings UI waits on area A's shared settings page).
