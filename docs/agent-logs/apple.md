@@ -270,3 +270,6 @@ Newest entries at the bottom. One entry per run: date UTC, what merged (PR links
 
 ## 2026-11-12 (hourly run)
 - No qa issues for area F beyond #513/#521/#573; none of my PRs open; #643/#682/#73/#875 are not mine (left alone). #875 is red on the intermittent `qml-fill-satellites-*` fill test (issue #876, area D), not an Apple problem. #573 item 6 re-checked: the whole Settings > Screen card (blanking, TV inset, Exit) is already hidden on iOS and there is no GPIO setting in QML, so the item is complete. What remains for #573 is area A (finder screen, camera preview layer and overlay QML) or needs a device (#513 keyboard check, finder accuracy). No code change; no on-device claims.
+
+## 2026-12-10 (hourly run)
+- No new qa issues for area F; none of my PRs open. #911 (expired Apple agreements) still awaits the owner; signed jobs stay blocked on it. #875/#73/#643/#682 are not mine (left alone). #573 remainder needs area A (finder/camera QML) or a device (#513). No code change; no on-device claims.
