@@ -282,3 +282,6 @@ Newest entries at the bottom. One entry per run: date UTC, what merged (PR links
 
 ## 2026-12-16 (hourly run)
 - No new qa issues for area F; none of my PRs open. #911 (Apple agreements) still awaits the owner. #875/#73 are conflicting and not mine (left alone). #573 remainder needs area A (finder/camera QML) or a device (#513). No code change; no on-device claims.
+
+## 2026-12-18 (hourly run)
+- No new qa issues for area F; none of my PRs open. #911 (Apple agreements) still awaits the owner; apple.yml main runs still fail on it. #875/#73 are conflicting and not mine (left alone). #573 remainder needs area A (finder/camera QML) or a device (#513). No code change; no on-device claims.
