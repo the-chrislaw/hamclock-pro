@@ -225,3 +225,7 @@ Newest entries at the bottom. One entry per run: date UTC, what merged (PR links
 ## 2026-12-31
 - Main's tvOS CI green (run 818, latest; no tvOS-path changes since); no open PR of mine, no [I] qa issues. Backlog complete apart from storm forecast tracks and signing/TestFlight (#58; #911 still open, owner action). No code change.
 - Next: nothing blocking.
+
+## 2027-01-01
+- Main's tvOS CI green (run 818, latest; no tvOS-path changes since); no open PR of mine, no [I] qa issues. Backlog complete apart from storm forecast tracks and signing/TestFlight (#58; #911 still open, owner action). No code change.
+- Next: nothing blocking.
